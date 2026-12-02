@@ -59,6 +59,24 @@ Snap Shot 2:  EC2 (Elastic Compute Cloud) – Instance
 
 
 
+<img width="692" height="368" alt="image" src="https://github.com/user-attachments/assets/fa5c911f-6a58-4a27-ae44-816bbb486a75" />
+
+<img width="692" height="368" alt="image" src="https://github.com/user-attachments/assets/5a44612b-601a-4e80-a375-7d44ea13b619" />
+
+<img width="692" height="368" alt="image" src="https://github.com/user-attachments/assets/f6778910-4c73-4ec2-8f4d-3a9b072f24bd" />
+
+<img width="692" height="368" alt="image" src="https://github.com/user-attachments/assets/8eaf0bdb-e0dc-4b0d-9469-d48990aaac25" />
+
+<img width="692" height="368" alt="image" src="https://github.com/user-attachments/assets/c7ac5b34-f930-4218-9384-54eb8e569ea9" />
+
+<img width="692" height="368" alt="image" src="https://github.com/user-attachments/assets/574f37fc-4664-4fc5-b133-823465bf5d40" />
+
+<img width="692" height="368" alt="image" src="https://github.com/user-attachments/assets/052b9894-3aa3-4aab-8c7b-5cdc0f6e8466" />
+
+
+
+
+
 
 
 
